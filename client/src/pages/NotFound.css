@@ -1,0 +1,26 @@
+.notfound {
+  min-height: calc(100vh - 60px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.notfound__inner { text-align: center; padding: 48px 24px; }
+
+.notfound__code {
+  font-family: var(--font-serif);
+  font-size: 6rem;
+  font-weight: 600;
+  color: var(--border);
+  line-height: 1;
+  margin-bottom: 16px;
+}
+
+.notfound__title {
+  font-family: var(--font-serif);
+  font-size: 1.75rem;
+  font-weight: 600;
+  margin-bottom: 12px;
+}
+
+.notfound__sub { color: var(--ink-muted); margin-bottom: 32px; }
